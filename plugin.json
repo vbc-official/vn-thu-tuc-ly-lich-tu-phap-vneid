@@ -1,0 +1,17 @@
+{
+  "name": "vn-thu-tuc-ly-lich-tu-phap-vneid",
+  "displayName": "Hướng dẫn Thủ tục Xin Cấp Phiếu Lý lịch Tư pháp Trực tuyến qua VNeID và Dịch vụ công",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/vn-thu-tuc-ly-lich-tu-phap-vneid",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Hướng dẫn Thủ tục Xin Cấp Phiếu Lý lịch Tư pháp Trực tuyến qua VNeID và Dịch vụ công - quy trình đăng ký cấp Phiếu Lý lịch tư pháp số 1 và số 2 trực | AI Skill Hành chính NĐ 30/2020",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill vn-thu-tuc-ly-lich-tu-phap-vneid cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho vn-thu-tuc-ly-lich-tu-phap-vneid"
+  ]
+}
